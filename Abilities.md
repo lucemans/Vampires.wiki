@@ -3,7 +3,7 @@ Just as any other Vampire plugin that you may find the vampire race has certain 
 ***
 
 ## Daylight
-Everybody must have heard of Vampires who have contact with sunlight and within seconds of time they completely vamporize and never return... Well... that's not really possible to do in Minecraft nor would it be fun. Thats why Vampires don't turn into dust, they turn into stone. On contact with daylight they will solidify and won't be capable of moving till they cooldown.
+Everybody must have heard of Vampires who have contact with sunlight and within seconds of time they completely vamporize and never return... Well... that's not really possible to do in Minecraft nor would it be fun. Thats why Vampires don't turn into dust, they turn into stone. On contact with daylight they will solidify and won't be capable of moving till they cooldown. Cooling down can occur through rain or snow or till day ends and everything turns dark or once someone seeks cover.
 ## Water Breathing
 As if Vampires where not awesome enough they can stay underwater for the longest time!! Due to their practice for the past XXXX years of having to hide underwater and in caves they have tough themselves how to hold their breath and prehaps even stop it. If you ever see a Vampire hide in the water, don't bother waiting for it to come out... It won't and even if you try to jump in and fight it.. if its deep enough you won't even make it to him or her.
 ## Mob Truce/v nv
