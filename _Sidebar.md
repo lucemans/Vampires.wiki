@@ -1,1 +1,1 @@
-ghjh
+Plugin can not be found anywhere online and is currently restricted to play.fantasyserver.eu
