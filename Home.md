@@ -1,2 +1,1 @@
-Welcome to the Vampires wiki!
-__
+Welcome to the documentation completely based on all the nonsense surrounding vampires and all the mechanics from how to become one to what they can and what they can't. By reading this you will become a expert in nothing else that random information about vampires a 15 year old could come up with and code within an hour. Although this documentation might not include all features of the vampire race and some features are to be kept highly secret it does contain some of the basic foundational information on what you need to know to be a 'over the top vampire expert'.
