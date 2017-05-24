@@ -1,1 +1,1 @@
-dfsdf
+The current vampire leveling system has been implemented but does not contain any specific use. Soon vampires will be able to increase the amount of positive effects and amount of infections they can perform. Currently the way to get xp and levels is by being online under the full moon, 30xp per full moon and every 100xp you level up.
